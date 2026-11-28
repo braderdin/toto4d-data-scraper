@@ -1,9 +1,9 @@
 name: Sports Toto 4D Live Draw Checker & Telegram Result
 
 on:
-  schedule:
+#  schedule:
     # 10:00 Malam MYT = 14:00 UTC pada hari Ahad, Selasa, Rabu & Sabtu
-    - cron: '0 14 * * 0,2,3,6'
+#    - cron: '0 14 * * 0,2,3,6'
   workflow_dispatch: # Boleh dicetuskan secara manual
 
 jobs:

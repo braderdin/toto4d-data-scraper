@@ -1,10 +1,10 @@
 name: Sports Toto 4D Live Prediction & Notification Pipeline
 
 on:
-  schedule:
+#  schedule:
     # Berjalan jam 4:00 Pagi MYT sehari selepas malam cabutan: Isnin, Rabu, Khamis & Ahad
     # Persamaan UTC: Ahad, Selasa, Rabu & Sabtu jam 20:00 UTC
-    - cron: '0 20 * * 0,2,3,6'
+#    - cron: '0 20 * * 0,2,3,6'
   workflow_dispatch: # Membolehkan trigger manual bila-bila masa dari GitHub UI
 
 permissions:
